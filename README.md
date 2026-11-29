@@ -30,7 +30,6 @@ Voice AI, AI/ML, cybersecurity, distributed systems, cloud infrastructure, healt
 
 - [LinkedIn](https://www.linkedin.com/in/sadaqath-umair-hi15)
 - [X / Twitter](https://twitter.com/Sadaqath_Umair)
-- [Voicebid](https://www.voicebid.io)
 
 ---
 
