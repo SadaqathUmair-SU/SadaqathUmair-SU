@@ -6,7 +6,7 @@ I enjoy solving complex engineering problems and building scalable software solu
 
 ## 🚀 What I Do
 
-- **Software Engineering:** Full-stack, backend systems, and system design.
+- **Software Engineering:** Full-stack, UI/UX, backend systems, and system design.
 - **AI/ML & Voice AI:** Machine learning, speech technologies, and AI-powered applications.
 - **Systems & Infrastructure:** Distributed systems, cloud, and GPU computing.
 - **Security:** Cybersecurity, ethical hacking, and application security.
