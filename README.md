@@ -1,10 +1,37 @@
-- 👋 Hi, I’m **@SadaqathUmair-SU**
-- 👀 I’m a Software Engineer II (AI/ML) who loves solving problems across, but not limited to, **Software/Fullstack Engineering, AI, Machine Learning, Systems Engineer, Infrastructure Engineering, GPU's, Ethical Hacking, Cloud, Security domains and Web3.0.**
-- 🌱 I’m currently working as a **Software Engineer II** @Eventbrite.
-- 💞️I enjoy tackling difficult problems in diverse fields such as healthcare, education, cybersecurity, and Space etc by identifying critical gaps and building efficient software solutions along with AI and machine learning models to address them.
-- 📫 How to reach me? **[LinkedIn](https://www.linkedin.com/in/sadaqath-umair-hi15) [Twitter](https://twitter.com/Sadaqath_Umair)**
+# Hey, I'm Sadaqath Umair 👋
 
-<!---
-SadaqathUmair-SU/SadaqathUmair-SU is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Software Engineer | AI/ML | Full-Stack | Systems & Infrastructure**
+
+I enjoy solving complex engineering problems and building scalable software solutions. My interests include AI/ML, Voice AI, distributed systems, cloud infrastructure, cybersecurity, GPU computing, and Web3.
+
+## 🚀 What I Do
+
+- **Software Engineering:** Full-stack, backend systems, and system design.
+- **AI/ML & Voice AI:** Machine learning, speech technologies, and AI-powered applications.
+- **Systems & Infrastructure:** Distributed systems, cloud, and GPU computing.
+- **Security:** Cybersecurity, ethical hacking, and application security.
+
+## 🛠️ Building
+
+### [Voicebid](https://www.voicebid.io) 🎙️
+
+Building a multi-model AI voice studio to explore, compare, and generate AI voices from multiple providers.
+
+- Compare voices using the same text.
+- Listen to and share voice samples and comparisons.
+- Estimate generation costs before generating.
+- Generate speech through AI tools and agents using [Voicebid MCP](https://www.voicebid.io/mcp).
+
+## 💡 Interests
+
+Voice AI, AI/ML, cybersecurity, distributed systems, cloud infrastructure, healthcare, education, space technology, and Web3.
+
+## 🤝 Connect
+
+- [LinkedIn](https://www.linkedin.com/in/sadaqath-umair-hi15)
+- [X / Twitter](https://twitter.com/Sadaqath_Umair)
+- [Voicebid](https://www.voicebid.io)
+
+---
+
+*Build things that matter. Stay curious. Keep experimenting.* 🚀
